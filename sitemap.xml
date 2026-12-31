@@ -1,2 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://synthesisbioconsulting.com/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://synthesisbioconsulting.com/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/case-studies/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/contact/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/investors/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/open-source/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/privacy/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/regulatory/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/agents/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/decision-support/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/design/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/drug-discovery/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/medical-imaging/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/omics/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/pipelines/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/services/samd/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/team/</loc></url>
+  <url><loc>https://synthesisbioconsulting.com/who-we-work-with/</loc></url>
+</urlset>

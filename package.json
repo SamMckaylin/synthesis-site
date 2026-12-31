@@ -1,0 +1,10 @@
+{
+  "name": "synthesis-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node check.mjs"
+  }
+}
