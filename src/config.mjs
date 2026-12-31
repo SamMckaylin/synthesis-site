@@ -18,17 +18,14 @@ export const FORM_PROCESSOR = 'Formspree';
 // While it is empty the "Book a 20-minute intro call" button is left out of the site.
 export const BOOKING_URL = '';
 
-// REGULATORY FRAMEWORKS, shown on the homepage
-// CONFIRM BEFORE SHIPPING: this is a placeholder list. Edit it, then set
-// REGULATORY_CONFIRMED to true to silence the build reminder.
-export const REGULATORY_CONFIRMED = false;
+// REGULATORY FRAMEWORKS, shown on the homepage and /regulatory/
+// Only list what you can back up. Set REGULATORY_CONFIRMED to false while a change
+// is waiting for sign-off, and the build will remind you.
+export const REGULATORY_CONFIRMED = true;
 export const REGULATORY_FRAMEWORKS = [
   'FDA 510(k)',
   'De Novo',
   'PCCP',
   'EU MDR',
   'UK MHRA',
-  'ISO 13485',
-  'HIPAA',
-  'GDPR',
 ];
