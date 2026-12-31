@@ -346,6 +346,11 @@ const VP = (() => {
       if (k === 5) { const N3 = [[.5, .2], [.2, .78], [.8, .78]]; N3.forEach((n, i) => { const m = N3[(i + 1) % 3]; for (let j = 1; j < 8; j++) dot(n[0] + (m[0] - n[0]) * j / 8, n[1] + (m[1] - n[1]) * j / 8, LIGHT, .35); sq(n[0] - .07, n[1] - .09, .14, .18, LIGHT, 1.5); });
         const f = (p * 3) % 3, i0 = Math.floor(f), a = N3[i0], b2 = N3[(i0 + 1) % 3], e = ease(f % 1); dot(a[0] + (b2[0] - a[0]) * e, a[1] + (b2[1] - a[1]) * e, HL, 1, z * 2); }
       if (k === 6) { for (let i = 0; i < 5; i++) { const n = [9, 12, 11, 12, 7][i], shown = Math.round(clamp(p * 6.5 - i) * n); for (let j = 0; j < shown; j++) dot(.12 + j * .065, .2 + i * .15, i === 0 ? HL : LIGHT, i === 0 ? 1 : .7); } }
+      if (k === 7) { const sl = Math.floor(p * 3), f = clamp((p * 3 % 1) * 1.7); sq(.22, .1, .7, .66, FOG, 1); x.clearRect(.1 * W, .2 * H, .7 * W, .68 * H); sq(.1, .2, .7, .68, LIGHT, 1.5); // a deck, one slide at a time
+        for (let j = 0; j < 6; j++) if (j < f * 6) dot(.18 + j * .06, .32, HL);
+        if (sl === 0) [9, 8, 5].forEach((n, i) => { for (let j = 0; j < n; j++) if (f * 4 > i + 1) dot(.18 + j * .065, .48 + i * .13, LIGHT, .7); });
+        if (sl === 1) for (let j = 0; j < 12; j++) if (j < f * 12) dot(.18 + j * .048, .76 - Math.pow(j / 11, 2) * .3, LIGHT, .8);
+        if (sl === 2) [2, 3, 4, 5].forEach((n, i) => { for (let j = 0; j < Math.round(n * f); j++) dot(.24 + i * .14, .78 - j * .075, i === 3 ? HL : LIGHT, i === 3 ? 1 : .7, z * 1.3); }); }
       x.globalAlpha = 1; });
     raf = vis.size && !RM ? requestAnimationFrame(draw) : 0;
   }

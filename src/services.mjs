@@ -61,4 +61,12 @@ export const SERVICES = [
     leave: 'a tool people can use first time',
     caseStudy: ['case-mtb', 'A tumour board assistant'],
   },
+  {
+    slug: 'design',
+    name: 'Pitch decks and design',
+    lead: 'We design the deck and help you prepare the pitch.',
+    description: 'Pitch deck and presentation design for biotech and healthtech companies, from people who understand the science. We also help you prepare the pitch.',
+    covers: ['Pitch decks', 'Presentations', 'Help preparing the pitch'],
+    leave: 'a finished deck, ready to present',
+  },
 ];
