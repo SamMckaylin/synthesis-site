@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=c8fdbadb">
-<script defer src="/assets/site.js?v=c0558e86"></script>
+<script defer src="/assets/site.js?v=626fa900"></script>
 </head>
 <body>
 <header class="top"><a class="wm" href="/" aria-label="Synthesis, home">synthesis<i>.</i></a><nav aria-label="Main"><a class="c hm" href="/">Home</a><a class="c" href="/case-studies/">Work</a><a class="c" href="/services/" aria-current="true">Services</a><a class="c" href="/team/">Team</a><a class="c" href="/investors/">Investors</a><a class="c" href="/contact/">Contact</a></nav></header>
@@ -56,14 +56,14 @@
       <p>The first conversation is free. Tell us where you are and we&rsquo;ll tell you what we would do next.</p>
     </div>
     <div>
-      <form id="ask" action="mailto:sam@synthesisbioconsulting.com" method="post" enctype="text/plain" data-endpoint="" data-email="sam@synthesisbioconsulting.com">
-        <div class="f"><label for="f-sci">What&rsquo;s the science?</label><textarea id="f-sci" name="science" rows="3" required aria-describedby="e-sci"></textarea><p class="err" id="e-sci" hidden>Tell us a little about the science first.</p></div>
-        <div class="f"><label for="f-stage">Where are you?</label><select id="f-stage" name="stage"><option>Preclinical</option><option>Clinical stage</option><option>Investor looking at a company</option></select></div>
-        <div class="f"><label for="f-prove">What do you need to prove, and by when?</label><input id="f-prove" name="prove" type="text"></div>
+      <form id="ask" action="https://formspree.io/f/xgayqprb" method="post" data-endpoint="https://formspree.io/f/xgayqprb" data-email="sam@synthesisbioconsulting.com">
+        <div class="f"><label for="f-sci">What&rsquo;s the science?</label><textarea id="f-sci" name="whats_the_science" rows="3" required aria-describedby="e-sci"></textarea><p class="err" id="e-sci" hidden>Tell us a little about the science first.</p></div>
+        <div class="f"><label for="f-stage">Where are you?</label><select id="f-stage" name="where_are_you"><option>Preclinical</option><option>Clinical stage</option><option>Investor looking at a company</option></select></div>
+        <div class="f"><label for="f-prove">What do you need to prove, and by when?</label><input id="f-prove" name="what_to_prove_and_by_when" type="text"></div>
         <div class="f"><label for="f-email">Where should we reply?</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required aria-describedby="e-email"><p class="err" id="e-email" hidden>We need an email address we can reply to.</p></div>
-        <input type="hidden" name="_subject" value="One question for Synthesis">
+        <input type="hidden" name="_subject" value="New enquiry via synthesisbioconsulting.com">
         <input class="vh" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn dark" type="submit">Send your question</button>
+        <button class="btn dark" type="submit">Send enquiry</button>
       </form>
       <div class="fstate" id="f-fail" role="alert"></div>
       <div class="fstate" id="f-sent" tabindex="-1" hidden></div>

@@ -394,14 +394,14 @@ let rz; if (VP) addEventListener('resize', () => { clearTimeout(rz); rz = setTim
   const busy = on => { btn.disabled = on; btn.textContent = on ? 'Sending\u2026' : label; form.setAttribute('aria-busy', String(on)); };
   // the visitor's answers as a ready-written email, for when sending fails
   const draft = () => `mailto:${email}?subject=${encodeURIComponent('One question for Synthesis')}&body=${encodeURIComponent(`The science:\n${sci.value.trim()}\n\nWhere we are: ${$('#f-stage').value}\n\nWhat we need to prove, and by when:\n${$('#f-prove').value.trim()}\n\nReply to: ${mail.value.trim()}\n`)}`;
-  const failed = (why, retry = 'Try again, or ') => { const p = el('p', `${why} Your answers are still here. ${retry}`), a = el('a', retry ? 'send them as an email' : 'Send them as an email'); a.href = draft(); p.append(a, ` to ${email}.`); fail.replaceChildren(p); };
-  const done = () => { sent.replaceChildren(el('p', 'Sent. Thank you.', 'say'), el('p', `We\u2019ll reply to ${mail.value.trim()}.`)); form.reset(); form.hidden = true; sent.hidden = false; sent.focus({ preventScroll: true }); sent.scrollIntoView({ block: 'center' }); };
+  const failed = (why, next = 'Try again, or email them to ') => { const p = el('p', `${why} Your answers are still here. ${next}`), a = el('a', email); a.href = draft(); p.append(a, '.'); fail.replaceChildren(p); };
+  const done = () => { sent.replaceChildren(el('p', 'Sent. Thank you.', 'say'), el('p', `We\u2019ll reply shortly to ${mail.value.trim()}.`)); form.reset(); form.hidden = true; sent.hidden = false; sent.focus({ preventScroll: true }); sent.scrollIntoView({ block: 'center' }); };
 
   form.addEventListener('submit', async e => {
     e.preventDefault(); if (btn.disabled) return;
     fail.replaceChildren();
     const bad = checked.filter(f => !mark(f)); if (bad.length) { bad[0].focus(); return; }
-    if (!endpoint) return failed('The form can\u2019t send right now.', '');
+    if (!endpoint) return failed('The form can\u2019t send right now.', 'Email them to ');
     busy(true);
     const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 15000);
     try {

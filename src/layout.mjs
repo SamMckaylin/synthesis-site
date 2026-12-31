@@ -46,13 +46,13 @@ const contact = page => {
     </div>
     <div>
       <form id="ask" ${action} data-endpoint="${attr(FORM_ENDPOINT)}" data-email="${EMAIL}">
-        <div class="f"><label for="f-sci">What&rsquo;s the science?</label><textarea id="f-sci" name="science" rows="3" required aria-describedby="e-sci"></textarea><p class="err" id="e-sci" hidden>Tell us a little about the science first.</p></div>
-        <div class="f"><label for="f-stage">Where are you?</label><select id="f-stage" name="stage"><option>Preclinical</option><option>Clinical stage</option><option>Investor looking at a company</option></select></div>
-        <div class="f"><label for="f-prove">What do you need to prove, and by when?</label><input id="f-prove" name="prove" type="text"></div>
+        <div class="f"><label for="f-sci">What&rsquo;s the science?</label><textarea id="f-sci" name="whats_the_science" rows="3" required aria-describedby="e-sci"></textarea><p class="err" id="e-sci" hidden>Tell us a little about the science first.</p></div>
+        <div class="f"><label for="f-stage">Where are you?</label><select id="f-stage" name="where_are_you"><option>Preclinical</option><option>Clinical stage</option><option>Investor looking at a company</option></select></div>
+        <div class="f"><label for="f-prove">What do you need to prove, and by when?</label><input id="f-prove" name="what_to_prove_and_by_when" type="text"></div>
         <div class="f"><label for="f-email">Where should we reply?</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required aria-describedby="e-email"><p class="err" id="e-email" hidden>We need an email address we can reply to.</p></div>
-        <input type="hidden" name="_subject" value="One question for Synthesis">
+        <input type="hidden" name="_subject" value="New enquiry via synthesisbioconsulting.com">
         <input class="vh" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn dark" type="submit">Send your question</button>
+        <button class="btn dark" type="submit">Send enquiry</button>
       </form>
       <div class="fstate" id="f-fail" role="alert"></div>
       <div class="fstate" id="f-sent" tabindex="-1" hidden></div>
