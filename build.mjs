@@ -34,7 +34,7 @@ const servicePage = (s, k) => ({
   <div class="demo" style="margin-top:clamp(40px,6vw,90px);align-items:start">
     <div>
       <p class="lead">${s.lead}</p>
-      <ul class="covers">${s.covers.map(c => `<li>${c}</li>`).join('')}</ul>
+${s.proof ? `      <div class="proof"><h2 class="n">${s.proofLabel || 'What we have done'}</h2><p>${s.proof}</p></div>\n` : ''}      <ul class="covers">${s.covers.map(c => `<li>${c}</li>`).join('')}</ul>
       <p class="out">You leave with <b>${s.leave}</b></p>
 ${s.caseStudy ? `      <p class="out">Case study <b><a href="/case-studies/#${s.caseStudy[0]}">${s.caseStudy[1]}</a></b></p>\n` : ''}      <a class="btn" href="/contact/" style="margin-top:28px">Bring us one question</a>
     </div>

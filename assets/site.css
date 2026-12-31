@@ -192,3 +192,7 @@ canvas.sg.big{display:block;width:100%;height:auto;aspect-ratio:4/3;max-width:56
 .top [aria-current],.fnav [aria-current]{text-decoration-color:var(--coral);text-decoration-thickness:2px}
 @media (max-width:859px){.top{flex-wrap:wrap;gap:14px 0;padding-top:20px}.top nav{width:100%;flex-wrap:wrap;gap:14px clamp(10px,4vw,20px)}.fnav{gap:18px 22px}.view{padding-top:140px}.close.page{margin-top:112px}}
 @media (max-width:359px){.top nav{column-gap:9px}.top nav a.c{font-size:12px}}
+/* service pages: the evidence */
+.proof{margin-top:28px}
+.demo .proof h2{font:400 13px/1.5 var(--mono);letter-spacing:0;margin:0 0 8px}
+.proof p{font-size:clamp(17px,1.35vw,20px);line-height:1.45;max-width:30em}
