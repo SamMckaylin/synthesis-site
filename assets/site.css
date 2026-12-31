@@ -187,3 +187,8 @@ canvas.sg.big{display:block;width:100%;height:auto;aspect-ratio:4/3;max-width:56
 .frames ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 0;font:400 13px/1.6 var(--mono)}
 .frames li:not(:last-child)::after{content:'/';color:var(--coral);margin:0 .8em}
 @media (max-width:859px){.shapes ol{grid-template-columns:minmax(0,1fr)}.shapes li + li{border-top:1px solid var(--line)}}
+/* navigation: show where you are, and give thumbs something to hit */
+.top nav a,.fnav a{padding:12px 0;margin:-12px 0}
+.top [aria-current],.fnav [aria-current]{text-decoration-color:var(--coral);text-decoration-thickness:2px}
+@media (max-width:859px){.top{flex-wrap:wrap;gap:14px 0;padding-top:20px}.top nav{width:100%;flex-wrap:wrap;gap:14px clamp(10px,4vw,20px)}.fnav{gap:18px 22px}.view{padding-top:140px}.close.page{margin-top:112px}}
+@media (max-width:359px){.top nav{column-gap:9px}.top nav a.c{font-size:12px}}

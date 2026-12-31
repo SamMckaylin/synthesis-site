@@ -105,7 +105,7 @@ const VP = (() => {
   function draw() {
     if (!W) return;
     ctx.fillStyle = FILM; ctx.fillRect(0, 0, W, H);
-    const wide = W >= 860, s = wide ? Math.min(W * .46 / 1.25, H * .64) : Math.min(W * .88 / 1.25, H * .32), ox = wide ? W * .47 + (W * .5 - 1.25 * s) / 2 : (W - 1.25 * s) / 2, oy = wide ? (H - s) / 2 : H * .1, sz = Math.max(1.6, s / 300);
+    const wide = W >= 860, top = Math.max(H * .1, 110) /* below the two-row phone header */, s = wide ? Math.min(W * .46 / 1.25, H * .64) : Math.min(W * .88 / 1.25, H * .32, Math.max(H * .2, H * .46 - top - 6)), ox = wide ? W * .47 + (W * .5 - 1.25 * s) / 2 : (W - 1.25 * s) / 2, oy = wide ? (H - s) / 2 : top, sz = Math.max(1.6, s / 300);
     const push = stage === 0 && ptr.k > .01, PR = 130;
     for (let pass = 0; pass < 3; pass++) { ctx.fillStyle = pass === 1 ? HL : LIGHT; ctx.globalAlpha = pass === 2 ? .26 : pass ? 1 : .86;
       for (let i = 0; i < N; i++) if (ch[i] === pass) { let x = ox + cur[i * 2] * s, y = oy + cur[i * 2 + 1] * s;
@@ -294,7 +294,7 @@ const VP = (() => {
 /* ---------- who are you, and the spend-follows-proof chart ---------- */
 (() => {
   const c = $('#rw'); if (!c) return;
-  const LINES = ['Your method works in your lab. We make it run outside it.', 'Reach your next raise on evidence, with runway to spare.', 'Diligence from people who\u2019ve built what they\u2019re assessing.'];
+  const LINES = ['We make your lab\u2019s method run in other people\u2019s hands.', 'Get evidence for your next raise before the money runs out.', 'Diligence from people who\u2019ve built what they\u2019re assessing.'];
   $$('.pick .btn').forEach(b => b.addEventListener('click', () => { $$('.pick .btn').forEach(q => q.classList.toggle('on', q === b)); $('#who').textContent = LINES[+b.dataset.w]; }));
   const x = c.getContext('2d'), NAMES = ['TRANSLATION', 'EVALUATION', 'BUILDING', 'VALIDATION'];
   const usual = [[0, 0], [.07, .6], [.3, .7], [.65, .8], [1, .88]], ours = [[0, .03], [.25, .03], [.25, .13], [.5, .13], [.5, .28], [.75, .28], [.75, .47], [1, .47]];

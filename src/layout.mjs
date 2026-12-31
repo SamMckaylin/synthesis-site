@@ -1,8 +1,8 @@
 import { SITE, EMAIL, FORM_ENDPOINT, BOOKING_URL } from './config.mjs';
 
-const NAV = [['/', 'Home'], ['/case-studies/', 'Work'], ['/services/', 'Services'], ['/team/', 'Team', 'hm'], ['/investors/', 'Investors', 'hm'], ['/contact/', 'Contact']];
-const FOOTER_NAV = [['/', 'Home'], ['/case-studies/', 'Work'], ['/services/', 'Services'], ['/team/', 'Team'], ['/who-we-work-with/', 'Who we work with'], ['/investors/', 'For investors'], ['/regulatory/', 'Regulatory'], ['/open-source/', 'Open source'], ['/contact/', 'Contact'], ['/privacy/', 'Privacy']];
-const link = (page, [href, label], cls = '') => `<a${cls && ` class="${cls}"`} href="${href}"${href === page.path ? ' aria-current="page"' : ''}>${label}</a>`;
+const NAV = [['/', 'Home', 'hm'], ['/case-studies/', 'Work'], ['/services/', 'Services'], ['/team/', 'Team'], ['/investors/', 'Investors'], ['/contact/', 'Contact']];
+const FOOTER_NAV = [['/', 'Home'], ['/case-studies/', 'Work'], ['/services/', 'Services'], ['/team/', 'Team'], ['/who-we-work-with/', 'Who we work with'], ['/investors/', 'Investors'], ['/regulatory/', 'Regulatory'], ['/open-source/', 'Open source'], ['/contact/', 'Contact'], ['/privacy/', 'Privacy']];
+const link = (page, [href, label], cls = '') => `<a${cls && ` class="${cls}"`} href="${href}"${href === page.path ? ' aria-current="page"' : href !== '/' && page.path.startsWith(href) ? ' aria-current="true"' : ''}>${label}</a>`;
 const attr = s => s.replace(/"/g, '&quot;');
 
 const OG_IMAGE = `${SITE}/og-image.png`;
@@ -42,7 +42,7 @@ const contact = page => {
   <div class="cgrid">
     <div>
       <${h}>Bring us one question.</${h}>
-      <p>Our first conversation is always free and you&rsquo;ll come away knowing the easiest path to your next milestone.</p>
+      <p>The first conversation is free. Tell us where you are and we&rsquo;ll tell you what we would do next.</p>
     </div>
     <div>
       <form id="ask" ${action} data-endpoint="${attr(FORM_ENDPOINT)}" data-email="${EMAIL}">
