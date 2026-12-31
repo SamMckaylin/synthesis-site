@@ -64,7 +64,7 @@ export const SERVICES = [
     name: 'Clinical decision support and research tools',
     lead: 'Tools for clinicians and scientists that pull complex data together and draft the reports.',
     description: 'Clinical decision support and research tools: language models over clinical and molecular data, knowledge graphs, and drafted reports reviewed by a clinician.',
-    proof: 'Our tumour board assistant has supported hundreds of patient cases.',
+    proof: 'Our tumour board assistant has supported hundreds of patient cases. It collates all of a patient&rsquo;s data in one place and flags the gaps, which cuts days of work to 30 minutes a patient.',
     covers: ['Language models over clinical and molecular data', 'Knowledge graphs for target and drug prioritisation', 'Drafting of reports and letters, reviewed by a clinician', 'Research tooling for R&amp;D teams'],
     leave: 'a tool people can use first time',
     caseStudy: ['case-mtb', 'A tumour board assistant'],
