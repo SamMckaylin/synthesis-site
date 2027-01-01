@@ -24,7 +24,7 @@ export const SERVICES = [
     name: 'Medical imaging AI',
     lead: 'Computer vision for diagnostic imaging and screening.',
     description: 'Medical imaging AI: computer vision models for diagnostic imaging and high-throughput screens, tested on unseen data, with the failure cases written up.',
-    proof: 'We built a fracture detection model on more than 250,000 images from across the body. It reached an AUROC above 0.98 in testing and is still in development.',
+    proof: 'We built a model that detects extremity fractures, using more than 250,000 images. It reached an AUROC above 0.98 in testing and is still in development.',
     covers: ['Models for diagnostic imaging', 'Image analysis for high-throughput screens', 'Testing on data the model has not seen'],
     leave: 'a tested model, with its failure cases written up',
     caseStudy: ['case-paed', 'Paediatric fracture detection'],
